@@ -1,0 +1,136 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding-top: 60px;
+  background: #f4f5f7;
+  font-family: "Hiragino Sans", "Yu Gothic", sans-serif;
+  color: #2d2d2d;
+}
+
+.app {
+  width: 100%;
+  max-width: 480px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.08);
+  padding: 24px;
+}
+
+h1 {
+  margin: 0 0 20px;
+  font-size: 24px;
+  text-align: center;
+}
+
+.todo-form {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 16px;
+}
+
+.todo-form input {
+  flex: 1;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+.todo-form button {
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  background: #4a7dff;
+  color: #fff;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.todo-form button:hover {
+  background: #3a68e0;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.filter-btn {
+  flex: 1;
+  padding: 6px 8px;
+  border: 1px solid #ddd;
+  background: #fff;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+.filter-btn.active {
+  background: #4a7dff;
+  color: #fff;
+  border-color: #4a7dff;
+}
+
+.todo-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  min-height: 40px;
+}
+
+.todo-item {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 4px;
+  border-bottom: 1px solid #eee;
+}
+
+.todo-item .text {
+  flex: 1;
+  font-size: 14px;
+  word-break: break-all;
+}
+
+.todo-item.completed .text {
+  text-decoration: line-through;
+  color: #aaa;
+}
+
+.todo-item .delete-btn {
+  border: none;
+  background: none;
+  color: #d9534f;
+  cursor: pointer;
+  font-size: 16px;
+  line-height: 1;
+}
+
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 16px;
+  font-size: 13px;
+  color: #777;
+}
+
+#clear-completed {
+  border: none;
+  background: none;
+  color: #4a7dff;
+  cursor: pointer;
+  font-size: 13px;
+}
+
+#clear-completed:hover {
+  text-decoration: underline;
+}

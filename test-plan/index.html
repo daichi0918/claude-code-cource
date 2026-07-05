@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>東京の天気</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="app">
+    <h1>東京の天気</h1>
+    <p id="today-date" class="today-date"></p>
+
+    <div id="loading" class="state-message">取得中...</div>
+
+    <div id="error" class="state-message error hidden">
+      <p id="error-text">天気情報の取得に失敗しました。</p>
+      <button id="retry-btn">再試行</button>
+    </div>
+
+    <div id="weather-card" class="weather-card hidden">
+      <div class="weather-icon" id="weather-icon"></div>
+      <div class="weather-desc" id="weather-desc"></div>
+      <div class="temperature" id="temperature"></div>
+
+      <div class="details">
+        <div class="detail-item">
+          <span class="label">湿度</span>
+          <span class="value" id="humidity"></span>
+        </div>
+        <div class="detail-item">
+          <span class="label">風速</span>
+          <span class="value" id="wind-speed"></span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
